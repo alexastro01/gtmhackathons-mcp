@@ -52,6 +52,14 @@ claude mcp add gtmhackathons -- node /ABS/PATH/TO/gtmhackathons-mcp/dist/index.j
 - [Public RSS Feed](https://gtmhackathons.com/feed.xml)
 - [LLMs Index (`llms.txt`)](https://gtmhackathons.com/llms.txt)
 
+## Try it on Glama
+
+Browse the server's tools, check its quality score, or test it online in [MCP Inspector](https://glama.ai/mcp/inspector) via the [gtmhackathons-mcp listing on Glama](https://glama.ai/mcp/servers/alexastro01/gtmhackathons-mcp).
+
+<a href="https://glama.ai/mcp/servers/alexastro01/gtmhackathons-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/alexastro01/gtmhackathons-mcp/badge" alt="gtmhackathons-mcp MCP server" />
+</a>
+
 ## License
 
 MIT
